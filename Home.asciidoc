@@ -141,9 +141,9 @@ php bin/magento setup:static-content:deploy
 
 === Install via Magento® Marketplace
 
-The repo.magento.com repository, where Magento® 2 and third-party component Composer packages are stored, requires authentication.
-To provide secure authentication, we enable you to generate a pair 32-character authentication tokens you can use to access the repository.
-You generate, access, and can also delete or regenerate your keys using Magento® Marketplace.
+The `repo.magento.com` repository, where Magento® 2 and third-party component Composer packages are stored, requires authentication.
+To provide secure authentication, we enable you to generate a pair of 32-character authentication tokens. You can use this tokens to access the repository.
+You generate, access, delete and regenerate your keys using `Magento® Marketplace`.
 
 ==== To get your authentication keys:
 . Go to `Magento® Marketplace`.
@@ -158,4 +158,41 @@ _If you do not have a free account, click Create an Account._
 . Click `Generate New`, and use the `Public Key` as your user name and the `Private Key` as your password.
 
 == Configuring the Price Module
-. Set `Enabled` to `Yes`
+. Go to menu `Stores` -> `Settings` -> `Configuration`
++
+.CreditClick Price Module settings
+image::images/1_settings.png[]
+
+. *Enable on Catalog Category overview* -> will enable button:
++
+.Catalog Category overview
+image::images/2_overview.png[]
+
+. *Enable on Catalog Product detail* -> will enable button:
++
+.Catalog Product detail
+image::images/4_detail.png[]
+
+. *Enable on Catalog Search results* -> will enable button:
++
+.Catalog Search results
+image::images/3_search.png[]
+
+. *Enable on Checkout Cart* -> will enable button:
++
+.Checkout Cart
+image::images/5_cart.png[]
+
+. The type of button is reserved for future use
+. You can also add your custom css to fit your own theme, for example:
+
+[source,css]
+----
+.cart_totals .cc-wrapper .cc-btn {
+    margin-bottom: 10px;
+}
+
+.product .cc-wrapper .cc-btn {
+    margin-bottom: 10px;
+}
+----
