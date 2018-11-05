@@ -59,6 +59,16 @@ The CreditClick Price Module for Magento2 is compatible with:
 
 === Install with Composer
 
+. Check if your server has composer installed by running the following command:
++
+[source,shell]
+----
+composer –v
+----
++
+If your server doesn’t have the composer install, you can easily install it.
+https://getcomposer.org/doc/00-intro.md#installation-linux-unix-osx
+
 . Go to the Magento 2 root folder
 . Add CreditClick Price Module repository to composer:
 +
@@ -79,6 +89,7 @@ composer require creditclick/price_module:dev-master
 [source,shell]
 ----
 php bin/magento setup:upgrade
+php bin/magento cache:clean
 php bin/magento setup:static-content:deploy
 ----
 
@@ -95,6 +106,7 @@ php bin/magento setup:static-content:deploy
 [source,shell]
 ----
 php bin/magento setup:upgrade
+php bin/magento cache:clean
 php bin/magento setup:static-content:deploy
 ----
 
@@ -123,7 +135,27 @@ git clone git@github.com:CreditClick/PriceModuleMagento2.git CreditClick/PriceMo
 [source,shell]
 ----
 php bin/magento setup:upgrade
+php bin/magento cache:clean
 php bin/magento setup:static-content:deploy
 ----
 
+=== Install via Magento® Marketplace
+
+The repo.magento.com repository, where Magento® 2 and third-party component Composer packages are stored, requires authentication.
+To provide secure authentication, we enable you to generate a pair 32-character authentication tokens you can use to access the repository.
+You generate, access, and can also delete or regenerate your keys using Magento® Marketplace.
+
+==== To get your authentication keys:
+. Go to `Magento® Marketplace`.
+. Click `Sign In` and enter your login credentials.
++
+_If you do not have a free account, click Create an Account._
+. After you log in, click `My Access Keys`.
+. Get your secure access keys on `Magento® Marketplace`
+. If you already have keys, use the `Public Key` as your user name and the `Private Key` as your password.
+. To create a new key pair, click `Create a New Access Key`.
+. When prompted, enter a descriptive name to identify the key pair.
+. Click `Generate New`, and use the `Public Key` as your user name and the `Private Key` as your password.
+
 == Configuring the Price Module
+. Set `Enabled` to `Yes`
