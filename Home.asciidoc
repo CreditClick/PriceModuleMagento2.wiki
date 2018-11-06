@@ -100,6 +100,9 @@ php bin/magento setup:static-content:deploy
 . To download the Magento 2 Price Module please visit
   our https://github.com/CreditClick/PriceModuleMagento2/releases[releases page on GitHub]
   and download the archive with the latest version to your computer.
++
+.Download the archive at https://github.com/CreditClick/PriceModuleMagento2/releases[GitHub]
+image::images/6_download.png[]
 
 . Extract the archive to `app/code/CreditClick/PriceModule`
 
