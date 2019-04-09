@@ -33,7 +33,15 @@ and in the shopping cart ("Pay at once or pay X per month").
 The estimated cost per month is calculated automatically and is explained to the consumer in compliance with the local credit regulation.
 
 Please note that the CreditClick Price Module is only displayed on the product page when the
-product offered costs at least € 250 and up to € 1,000.
+product offered amount is within the limits of the country.
+
+|===
+|  | Minimum amount | Maximum amount
+
+| The Netherlands | € 250,- | € 1000,-
+
+| Germany  | € 150,- | € 5000,-
+|===
 
 .Example of the Price Module
 image::images/example.png[]
@@ -43,19 +51,7 @@ The CreditClick Price Module for Magento2 is compatible with:
 
 - *Magento 2* versions: v2.1.0 - v2.2.6
 
-//== Download the Price Module
-//To download the WooCommerce Price Module please visit
-//our https://github.com/CreditClick/PriceModuleWooCommerce/releases[releases page on GitHub]
-//and download the archive with the latest version to your computer.
-//
-//.Download the package
-//image::images/1_download.png[]
-
 == Installing the Price Module
-//[IMPORTANT]
-//====
-//If you want to upgrade the plugin, please follow the steps described in <<Upgrading from a previous version of the Price Module>> first.
-//====
 
 === Install with Composer
 
@@ -188,7 +184,7 @@ image::images/3_search.png[]
 .Checkout Cart
 image::images/5_cart.png[]
 
-. The type of button is reserved for future use
+. The *Country* option will set the country for which the offer is displayed. The offer is specific to this country.
 . You can also add your custom css to fit your own theme, for example:
 
 [source,css]
